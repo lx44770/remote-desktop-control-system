@@ -1,0 +1,23 @@
+# 构建产物
+build/
+.vs/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+*.user
+*.suo
+*.ilk
+*.pdb
+*.obj
+*.tlog
+
+# 运行/测试产物
+debug.log
+.screenshots/
+*.rdpkg
+*.rdbak
+*.part
+
+# 如需公开仓库，可把内部文档也忽略
+ .trae/
